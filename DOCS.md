@@ -43,7 +43,9 @@ in plugin > DBLCard.m check target Membership checkbox.
 go to Staging > config.xml and add the following feature:
 
 `<feature name="CardReader">`
+
         `<param name="ios-package" value="DBLCard" />`
+
  `</feature>`
         
 The plugin is currently in beta tests.
