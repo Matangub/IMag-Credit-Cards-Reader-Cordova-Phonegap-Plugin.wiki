@@ -3,7 +3,7 @@ Phonegap\Cordova Credit cards reader plugin with the IMagPay Device for Mobile P
 
 example of the device: http://img2.en.china.cn/0/2_849_30052_502_337.jpg
 
-DOCS:
+**DOCS:**
 
 To listen for cards swipe, go to your cordova project > www > js > index.js and add the following code:
 
@@ -20,10 +20,12 @@ To listen for cards swipe, go to your cordova project > www > js > index.js and 
 In order for the plugin to work, you must add\set the following settings for each platforms:
 
 **android**
+
 add audio permission. in your project platforms > android > open androidManifest.xml and add this:
 `<uses-permission android:name="android.permission.RECORD_AUDIO" />`
 
 **IOS - in your project's target && project:**
+
 disable bit code
 
 make sure in other linker flags there is $(inherited) 
