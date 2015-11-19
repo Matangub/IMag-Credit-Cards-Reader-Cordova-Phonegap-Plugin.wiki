@@ -22,6 +22,7 @@ In order for the plugin to work, you must add\set the following settings for eac
 **android**
 
 add audio permission. in your project platforms > android > open androidManifest.xml and add this:
+
 `<uses-permission android:name="android.permission.RECORD_AUDIO" />`
 
 **IOS - in your project's target && project:**
@@ -40,6 +41,7 @@ architectures: click on other and remove first line and add armv7 and armv7s. af
 in plugin > DBLCard.m check target Membership checkbox.
 
 go to Staging > config.xml and add the following feature:
+
 `<feature name="CardReader">`
         `<param name="ios-package" value="DBLCard" />`
  `</feature>`
