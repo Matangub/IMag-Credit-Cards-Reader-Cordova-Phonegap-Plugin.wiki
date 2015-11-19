@@ -37,10 +37,6 @@ in CordovaLib.xcodeproj set to build active architectures only to no.
 
 architectures: click on other and remove first line and add armv7 and armv7s. afterwards click again and change to standard architectures
 
-
-
-Plugin 'CardReader' not found, or is not a CDVPlugin. Check your plugin mapping in config.xml.
-
 in plugin > DBLCard.m check target Membership checkbox.
 
 go to Staging > config.xml and add the following feature:
